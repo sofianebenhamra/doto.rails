@@ -1,0 +1,22 @@
+<div id="<%= dom_id todo %>" class="w-full sm:w-auto my-5 space-y-5">
+  <div>
+    <strong class="block font-medium mb-1">Name:</strong>
+    <%= todo.name %>
+  </div>
+  <div>
+    <strong class="block font-medium mb-1">Task:</strong>
+    <%= todo.task %>
+  </div>
+    <div>
+    <strong class="block font-medium mb-1">completed:</strong>
+    <%= todo.completed %>
+  </div>
+    <div>
+    <strong class="block font-medium mb-1">priority:</strong>
+    <%= todo.priority %>
+  </div>
+    <div>
+    <strong class="block font-medium mb-1">Project:</strong>
+    <%= link_to todo.project.name, project_path(todo.project) %>
+  </div>
+</div>
